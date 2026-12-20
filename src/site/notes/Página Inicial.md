@@ -46,7 +46,7 @@ Acesse o [livro de regras](https://1drv.ms/b/c/5923b906b67d34e0/IQAuVs8D8NrqRpip
 
 | Nota                                                             | Modificado em               |
 | ---------------------------------------------------------------- | --------------------------- |
-| [[3. Sessões de jogo/4. Quarta sessão\|4. Quarta sessão]]     | 3:03 PM - December 19, 2026 |
+| [[3. Sessões de jogo/4. Quarta sessão\|4. Quarta sessão]]     | 9:16 AM - December 20, 2026 |
 | [[Página Inicial\|Página Inicial]]                            | 4:45 PM - November 20, 2026 |
 | [[3. Sessões de jogo/3. Terceira sessão\|3. Terceira sessão]] | 4:09 PM - November 20, 2026 |
 | [[3. Sessões de jogo/2. Segunda sessão\|2. Segunda sessão]]   | 4:09 PM - November 20, 2026 |
