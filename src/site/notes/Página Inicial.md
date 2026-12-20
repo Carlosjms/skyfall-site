@@ -44,15 +44,15 @@ Acesse o [livro de regras](https://1drv.ms/b/c/5923b906b67d34e0/IQAuVs8D8NrqRpip
 
 # 🕓 Recentemente atualizado
 
-| Nota                                                                         | Modificado em               |
-| ---------------------------------------------------------------------------- | --------------------------- |
-| [[Página Inicial\|Página Inicial]]                                        | 4:45 PM - November 20, 2026 |
-| [[3. Sessões de jogo/Terceira sessão\|Terceira sessão]]                   | 4:09 PM - November 20, 2026 |
-| [[3. Sessões de jogo/Segunda sessão\|Segunda sessão]]                     | 4:09 PM - November 20, 2026 |
-| [[1. Grupo/Personagens/Visão Geral\|Visão Geral]]                         | 4:02 PM - November 20, 2026 |
-| [[1. Grupo/Personagens/Rue\|Rue]]                                         | 4:01 PM - November 20, 2026 |
-| [[1. Grupo/Personagens/Puck\|Puck]]                                       | 4:00 PM - November 20, 2026 |
-| [[1. Grupo/Personagens/Dodoia Braith\|Dodoia Braith]]                     | 3:59 PM - November 20, 2026 |
-| [[1. Grupo/Personagens/Corythomantis greeningi\|Corythomantis greeningi]] | 3:58 PM - November 20, 2026 |
+| Nota                                                             | Modificado em               |
+| ---------------------------------------------------------------- | --------------------------- |
+| [[3. Sessões de jogo/4. Quarta sessão\|4. Quarta sessão]]     | 3:03 PM - December 19, 2026 |
+| [[Página Inicial\|Página Inicial]]                            | 4:45 PM - November 20, 2026 |
+| [[3. Sessões de jogo/3. Terceira sessão\|3. Terceira sessão]] | 4:09 PM - November 20, 2026 |
+| [[3. Sessões de jogo/2. Segunda sessão\|2. Segunda sessão]]   | 4:09 PM - November 20, 2026 |
+| [[1. Grupo/Personagens/Visão Geral\|Visão Geral]]             | 4:02 PM - November 20, 2026 |
+| [[1. Grupo/Personagens/Rue\|Rue]]                             | 4:01 PM - November 20, 2026 |
+| [[1. Grupo/Personagens/Puck\|Puck]]                           | 4:00 PM - November 20, 2026 |
+| [[1. Grupo/Personagens/Dodoia Braith\|Dodoia Braith]]         | 3:59 PM - November 20, 2026 |
 
 { .block-language-dataview}
